@@ -46,7 +46,13 @@ The game grid is represented as a matrix, where:
 ---
 
 ## 🛠️ How to Run
-1. Compile the program using any C++ compiler (e.g., `g++ snake.cpp -o snake`).  
+## 🛠️ How to Run
+1. Compile the program using any C++ compiler. For example:
+```
+g++ Task1.cpp -o task1
+g++ Task2.cpp -o task2
+g++ Task3.cpp -o task3
+```
 2. Run the executable and follow the input format:
 width height
 apple_x apple_y
